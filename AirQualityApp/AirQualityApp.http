@@ -1,0 +1,6 @@
+@AirQualityApp_HostAddress = http://localhost:5062
+
+GET {{AirQualityApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

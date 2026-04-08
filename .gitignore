@@ -1,0 +1,27 @@
+# --- REACT / NODE RULES ---
+node_modules/
+/build
+/coverage
+.pnp
+.pnp.js
+.DS_Store
+*.env.local
+*.env.development.local
+*.env.test.local
+*.env.production.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- .NET / VISUAL STUDIO RULES ---
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# --- USER SPECIFIC ---
+App/appsettings.Development.json
